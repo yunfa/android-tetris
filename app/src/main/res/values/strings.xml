@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Tetris</string>
+    <string name="pause">暂停</string>
+    <string name="resume">继续</string>
+    <string name="new_game">新游戏</string>
+    <string name="score">分数: %1$d</string>
+    <string name="level">等级: %1$d</string>
+    <string name="game_over">游戏结束</string>
+    <string name="move_left">左移</string>
+    <string name="move_right">右移</string>
+    <string name="rotate">旋转</string>
+    <string name="drop">下落</string>
+</resources>
